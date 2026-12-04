@@ -4,7 +4,7 @@
  * Tests every C-era algorithm from the sorting series against
  * industry-standard sorting methods.
  *
- * Author: Pendry, S (algorithms) + Claude (benchmark harness)
+ * Author: S. Pendry (algorithms) + Claude (benchmark harness)
  * License: Apache 2.0
  *
  * Compile: gcc -O2 -o pendry_bench pendry_benchmark_c.c -lm

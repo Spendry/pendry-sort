@@ -5,7 +5,7 @@ Pendry Sort Series — Comprehensive Python Benchmark
 Tests every Python-era algorithm from the sorting series against
 industry-standard Python sorting methods.
 
-Author: Pendry, S (algorithms) + Claude (benchmark harness)
+Author: S. Pendry (algorithms) + Claude (benchmark harness)
 License: Apache 2.0
 
 Usage:

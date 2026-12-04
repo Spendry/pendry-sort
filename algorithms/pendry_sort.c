@@ -4,7 +4,7 @@
  * which is the runnable source of truth for every number in the paper.
  * Benchmark standing (35 patterns, 1M int32): #2 of 12 by total, 359,174 us; 35/35 tested, most wins (11), 0 N/A, 0 fails; 4.6x introsort aggregate
  *
- * Copyright 2026 HalfHuman Draft - Pendry, S
+ * Copyright 2026 S. Pendry
  * Licensed under the Apache License, Version 2.0
  */
 

@@ -1,6 +1,6 @@
 # Pendry Sort: Twelve Algorithms from First Principles
 
-**Sammuel Pendry** · implementation written in collaboration with Claude (Anthropic) · 2026
+**S. Pendry** · implementation written in collaboration with Claude (Anthropic) · 2026
 
 *One observation about disorder, followed to its end: five axioms, three algorithm lineages, twelve algorithms on one benchmark, three rediscoveries named honestly, and a sorting family that finishes the full suite.*
 

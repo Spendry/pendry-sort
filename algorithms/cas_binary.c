@@ -4,7 +4,7 @@
  * which is the runnable source of truth for every number in the paper.
  * Benchmark standing (35 patterns, 1M int32): 9/35 tested, 26 N/A; lowest per-pattern cost in the suite, 18,205 us total
  *
- * Copyright 2026 HalfHuman Draft - Pendry, S
+ * Copyright 2026 S. Pendry
  * Licensed under the Apache License, Version 2.0
  */
 

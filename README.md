@@ -2,7 +2,7 @@
 
 > Part of my [portfolio](https://github.com/Spendry/portfolio).
 
-Twelve sorting algorithms from first principles, developed and benchmarked in the open. The headline: an adaptive integer sort that completes a 35-pattern benchmark at 1M elements **4.6x faster than introsort in aggregate**, with the most pattern wins of any algorithm tested, built through guided AI development by someone who cannot read C.
+Twelve sorting algorithms from first principles, developed and benchmarked in the open. The headline: an adaptive integer sort that completes a 35-pattern benchmark at 1M elements **4.6x faster than introsort in aggregate**, with the most pattern wins of any algorithm tested.
 
 **Read the paper: [paper.md](paper.md)**
 
@@ -25,6 +25,8 @@ gcc -O2 -o pendry_bench benchmarks/pendry_benchmark.c -lm
 
 The timings in the paper come from one machine; the ratios are the claims. Run it on yours and check.
 
-## License
+## Credit and license
+
+Design, architecture and testing: S. Pendry. Code: Claude (Anthropic), written from plain-English descriptions. S. Pendry cannot read C, so every result here was checked by running the benchmark, not by reading the source; the paper's [How this was built](paper.md#how-this-was-built) tells it in full. The three known algorithms it rediscovered are named in the paper, not claimed.
 
 Text [CC BY 4.0](LICENSE-TEXT) · Code [Apache 2.0](LICENSE)

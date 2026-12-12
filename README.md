@@ -27,4 +27,4 @@ The timings in the paper come from one machine; the ratios are the claims. Run i
 
 ## License
 
-Text CC BY 4.0 · Code Apache 2.0
+Text [CC BY 4.0](LICENSE-TEXT) · Code [Apache 2.0](LICENSE)

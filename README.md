@@ -15,6 +15,7 @@ Twelve sorting algorithms from first principles, developed and benchmarked in th
 - [benchmarks/pendry_benchmark.c](benchmarks/pendry_benchmark.c): the C suite. All twelve algorithms, all 35 data patterns, correctness verified on every trial.
 - [benchmarks/pendry_benchmark.py](benchmarks/pendry_benchmark.py): the Python suite from the series' first era.
 - [assets/](assets/): the figures.
+- [confirmed-position-detection/](confirmed-position-detection/): the O(n) certificate at the front of Sieve Sort, with its reconstructed paper and reference code. Moved here from its own repo on 2026-12-12.
 
 ## Reproduce it
 
